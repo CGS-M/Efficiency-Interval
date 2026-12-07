@@ -1,31 +1,39 @@
 ﻿LOB,Interval,Forecasted Calls,Offered Calls,Answered Calls,Service Level%,ASA (secs),ABN%,Sum of OTF.,Sum of AHT.,Sum of Occ.,Sum of Met SLA
-Carelon Behavioral Health (Beacon CC) Grand Total,,1010,1079,1071,85.78%,26,0.74%,106.82%,445,79.62%,923
-Carelon Behavioral Health (Beacon CC),08:00,26,28,28,100.00%,3,0.00%,109.76%,256,30.86%,28
-Carelon Behavioral Health (Beacon CC),08:30,41,45,45,100.00%,2,0.00%,109.14%,417,69.25%,45
-Carelon Behavioral Health (Beacon CC),09:00,65,100,100,100.00%,2,0.00%,154.56%,248,53.78%,100
-Carelon Behavioral Health (Beacon CC),09:30,74,89,89,100.00%,4,0.00%,121.04%,434,75.38%,89
-Carelon Behavioral Health (Beacon CC),10:00,88,87,87,98.85%,7,0.00%,99.01%,411,71.40%,86
-Carelon Behavioral Health (Beacon CC),10:30,100,102,102,100.00%,2,0.00%,101.90%,462,81.05%,102
-Carelon Behavioral Health (Beacon CC),11:00,107,138,138,100.00%,2,0.00%,128.41%,358,74.14%,138
-Carelon Behavioral Health (Beacon CC),11:30,101,97,95,97.92%,7,1.03%,95.89%,468,83.22%,94
-Carelon Behavioral Health (Beacon CC),12:00,104,90,91,101.11%,3,0.00%,86.29%,550,80.48%,91
-Carelon Behavioral Health (Beacon CC),12:30,101,90,85,56.67%,54,2.22%,88.69%,542,89.56%,51
-Carelon Behavioral Health (Beacon CC),13:00,102,113,105,16.96%,154,3.54%,111.28%,480,99.62%,19
-Carelon Behavioral Health (Beacon CC),13:30,101,100,106,80.81%,37,1.00%,98.77%,538,97.13%,80
-Carelon Medical Benefits Management Grand Total,,1582,1652,1649,91.22%,14,0.18%,104.43%,404,63.93%,1507
-Carelon Medical Benefits Management,08:00,7,48,48,97.92%,3,0.00%,728.38%,274,18.68%,47
-Carelon Medical Benefits Management,08:30,18,84,84,100.00%,1,0.00%,456.77%,320,31.91%,84
-Carelon Medical Benefits Management,09:00,63,142,142,100.00%,1,0.00%,225.90%,398,61.45%,142
-Carelon Medical Benefits Management,09:30,127,136,136,94.85%,7,0.00%,106.88%,390,62.82%,129
-Carelon Medical Benefits Management,10:00,159,123,122,98.37%,1,0.00%,77.57%,411,57.31%,121
-Carelon Medical Benefits Management,10:30,162,165,166,92.12%,8,0.00%,101.92%,400,71.57%,152
-Carelon Medical Benefits Management,11:00,178,151,148,78.15%,57,1.32%,84.91%,423,57.18%,118
-Carelon Medical Benefits Management,11:30,192,173,173,100.00%,1,0.00%,90.01%,404,75.04%,173
-Carelon Medical Benefits Management,12:00,184,170,171,82.35%,16,0.00%,92.60%,354,72.78%,140
-Carelon Medical Benefits Management,12:30,184,145,145,89.66%,12,0.00%,78.64%,489,81.03%,130
-Carelon Medical Benefits Management,13:00,157,151,144,75.50%,38,0.66%,96.15%,443,72.72%,114
-Carelon Medical Benefits Management,13:30,151,164,170,95.73%,11,0.00%,108.35%,389,70.34%,157
-Legacy Behavioral Health Grand Total,,235,247,247,99.60%,1,0.00%,105.28%,593,51.98%,246
+Carelon Behavioral Health (Beacon CC) Grand Total,,11569,3144,3112,86.90%,0,0.70%,27.18%,440,79.82%,2732
+Carelon Behavioral Health (Beacon CC),08:00,204,56,56,100.00%,0,0.00%,27.44%,256,28.19%,56
+Carelon Behavioral Health (Beacon CC),08:30,330,90,90,100.00%,0,0.00%,27.29%,417,66.88%,90
+Carelon Behavioral Health (Beacon CC),09:00,518,200,200,100.00%,0,0.00%,38.64%,248,50.90%,200
+Carelon Behavioral Health (Beacon CC),09:30,588,178,178,100.00%,0,0.00%,30.26%,434,74.30%,178
+Carelon Behavioral Health (Beacon CC),10:00,703,174,174,98.85%,0,0.00%,24.75%,411,67.83%,172
+Carelon Behavioral Health (Beacon CC),10:30,801,204,204,100.00%,0,0.00%,25.47%,462,80.24%,204
+Carelon Behavioral Health (Beacon CC),11:00,860,276,276,100.00%,0,0.00%,32.10%,358,74.03%,276
+Carelon Behavioral Health (Beacon CC),11:30,809,194,190,96.91%,0,1.03%,23.97%,468,83.36%,188
+Carelon Behavioral Health (Beacon CC),12:00,834,180,182,101.11%,0,0.00%,21.57%,550,80.55%,182
+Carelon Behavioral Health (Beacon CC),12:30,812,180,170,56.67%,0,2.22%,22.17%,542,88.64%,102
+Carelon Behavioral Health (Beacon CC),13:00,812,226,210,16.81%,0,3.54%,27.82%,480,99.60%,38
+Carelon Behavioral Health (Beacon CC),13:30,810,224,236,82.14%,0,0.89%,27.65%,538,97.30%,184
+Carelon Behavioral Health (Beacon CC),14:00,872,270,264,97.78%,0,0.74%,30.96%,455,81.09%,264
+Carelon Behavioral Health (Beacon CC),14:30,840,258,256,90.70%,0,1.55%,30.72%,456,92.16%,234
+Carelon Behavioral Health (Beacon CC),15:00,863,240,240,100.00%,0,0.00%,27.80%,373,72.99%,240
+Carelon Behavioral Health (Beacon CC),15:30,913,194,186,63.92%,0,0.00%,21.25%,426,87.44%,124
+Carelon Medical Benefits Management Grand Total,,2259,2325,2317,88.65%,19,0.34%,102.91%,405,69.55%,2061
+Carelon Medical Benefits Management,08:00,7,48,48,97.92%,3,0.00%,728.38%,274,18.53%,47
+Carelon Medical Benefits Management,08:30,18,84,84,100.00%,1,0.00%,456.77%,320,33.86%,84
+Carelon Medical Benefits Management,09:00,63,142,142,100.00%,1,0.00%,225.90%,390,64.54%,142
+Carelon Medical Benefits Management,09:30,127,136,136,94.85%,7,0.00%,106.88%,385,64.58%,129
+Carelon Medical Benefits Management,10:00,159,123,122,98.37%,1,0.00%,77.57%,385,59.35%,121
+Carelon Medical Benefits Management,10:30,162,165,166,92.12%,8,0.00%,101.92%,394,73.40%,152
+Carelon Medical Benefits Management,11:00,178,151,148,78.15%,57,1.32%,84.91%,412,60.37%,118
+Carelon Medical Benefits Management,11:30,192,173,173,100.00%,1,0.00%,90.01%,402,75.76%,173
+Carelon Medical Benefits Management,12:00,184,170,171,82.35%,16,0.00%,92.60%,354,73.08%,140
+Carelon Medical Benefits Management,12:30,184,145,145,89.66%,12,0.00%,78.64%,489,83.49%,130
+Carelon Medical Benefits Management,13:00,157,151,144,75.50%,38,0.66%,96.15%,435,75.65%,114
+Carelon Medical Benefits Management,13:30,151,171,177,95.91%,11,0.00%,112.98%,380,70.80%,164
+Carelon Medical Benefits Management,14:00,171,187,187,100.00%,1,0.00%,109.45%,442,78.68%,187
+Carelon Medical Benefits Management,14:30,173,190,186,97.37%,2,0.00%,109.89%,370,80.94%,185
+Carelon Medical Benefits Management,15:00,172,159,148,31.45%,104,3.14%,92.38%,507,92.21%,50
+Carelon Medical Benefits Management,15:30,161,130,140,96.15%,40,0.00%,80.58%,363,65.86%,125
+Legacy Behavioral Health Grand Total,,326,333,333,99.70%,1,0.00%,102.02%,596,51.09%,332
 Legacy Behavioral Health,08:00,8,8,8,100.00%,3,0.00%,106.22%,498,43.76%,8
 Legacy Behavioral Health,08:30,7,9,9,88.89%,8,0.00%,124.48%,804,49.04%,8
 Legacy Behavioral Health,09:00,17,20,20,100.00%,1,0.00%,118.17%,429,47.45%,20
@@ -37,8 +45,12 @@ Legacy Behavioral Health,11:30,27,26,26,100.00%,1,0.00%,96.40%,696,39.99%,26
 Legacy Behavioral Health,12:00,22,29,29,100.00%,1,0.00%,134.20%,463,55.17%,29
 Legacy Behavioral Health,12:30,24,23,23,100.00%,1,0.00%,96.58%,719,55.77%,23
 Legacy Behavioral Health,13:00,20,22,22,100.00%,1,0.00%,112.78%,685,59.21%,22
-Legacy Behavioral Health,13:30,22,27,27,100.00%,1,0.00%,121.15%,618,69.24%,27
-Carelon Subrogation Grand Total,,290,333,327,84.94%,35,1.50%,115.00%,303,71.45%,282
+Legacy Behavioral Health,13:30,22,27,27,100.00%,1,0.00%,121.15%,618,68.65%,27
+Legacy Behavioral Health,14:00,26,20,20,100.00%,1,0.00%,77.74%,757,58.52%,20
+Legacy Behavioral Health,14:30,21,20,20,100.00%,1,0.00%,97.01%,649,62.19%,20
+Legacy Behavioral Health,15:00,20,19,19,100.00%,1,0.00%,93.12%,475,33.88%,19
+Legacy Behavioral Health,15:30,25,27,27,100.00%,1,0.00%,107.71%,498,39.06%,27
+Carelon Subrogation Grand Total,,422,465,459,88.39%,28,1.29%,110.15%,320,69.46%,411
 Carelon Subrogation,08:00,0,0,0,0.00%,0,0.00%,0.00%,0,0.00%,0
 Carelon Subrogation,08:30,18,17,17,100.00%,12,0.00%,94.44%,309,50.91%,17
 Carelon Subrogation,09:00,24,8,8,100.00%,1,0.00%,33.33%,335,43.09%,8
@@ -48,10 +60,14 @@ Carelon Subrogation,10:30,32,44,43,79.55%,40,2.27%,137.50%,231,88.49%,35
 Carelon Subrogation,11:00,27,35,36,102.86%,14,0.00%,132.08%,343,77.65%,36
 Carelon Subrogation,11:30,27,35,34,80.00%,37,0.00%,128.44%,336,79.01%,28
 Carelon Subrogation,12:00,23,23,24,104.35%,1,0.00%,98.59%,268,48.71%,24
-Carelon Subrogation,12:30,31,35,33,91.18%,16,5.71%,114.16%,316,74.86%,31
+Carelon Subrogation,12:30,31,35,33,88.57%,16,5.71%,114.16%,316,74.86%,31
 Carelon Subrogation,13:00,30,47,43,31.91%,144,4.26%,158.41%,353,99.54%,15
-Carelon Subrogation,13:30,31,27,28,103.70%,18,0.00%,88.06%,362,79.30%,28
-Ameriben - Provider Grand Total,,54,42,42,88.10%,13,0.00%,78.33%,460,24.97%,37
+Carelon Subrogation,13:30,31,33,35,106.06%,23,0.00%,107.63%,337,80.96%,35
+Carelon Subrogation,14:00,34,34,34,100.00%,7,0.00%,100.98%,353,62.77%,34
+Carelon Subrogation,14:30,35,37,37,100.00%,1,0.00%,106.75%,339,64.39%,37
+Carelon Subrogation,15:00,34,38,37,89.47%,20,2.63%,112.59%,431,79.15%,34
+Carelon Subrogation,15:30,31,17,17,100.00%,1,0.00%,55.74%,465,49.03%,17
+Ameriben - Provider Grand Total,,78,55,55,90.91%,11,0.00%,70.81%,511,27.52%,50
 Ameriben - Provider,08:00,1,0,0,0.00%,0,0.00%,0.00%,0,0.00%,0
 Ameriben - Provider,08:30,3,2,2,100.00%,3,0.00%,64.31%,505,30.79%,2
 Ameriben - Provider,09:00,4,4,4,100.00%,2,0.00%,106.95%,283,17.33%,4
@@ -64,7 +80,11 @@ Ameriben - Provider,12:00,6,4,4,100.00%,3,0.00%,68.14%,471,28.27%,4
 Ameriben - Provider,12:30,4,2,2,100.00%,1,0.00%,50.38%,612,21.46%,2
 Ameriben - Provider,13:00,5,8,8,37.50%,61,0.00%,147.87%,481,66.38%,3
 Ameriben - Provider,13:30,4,4,4,100.00%,2,0.00%,89.09%,691,43.48%,4
-Ameriben - Member Grand Total,,176,223,217,69.82%,53,2.24%,126.88%,1108,77.38%,155
+Ameriben - Provider,14:00,7,2,2,100.00%,3,0.00%,29.46%,570,31.67%,2
+Ameriben - Provider,14:30,5,1,1,100.00%,1,0.00%,20.45%,459,10.14%,1
+Ameriben - Provider,15:00,7,4,4,100.00%,3,0.00%,58.39%,625,22.78%,4
+Ameriben - Provider,15:30,6,6,6,100.00%,1,0.00%,108.70%,762,60.90%,6
+Ameriben - Member Grand Total,,243,289,283,66.78%,59,2.08%,118.83%,1236,80.71%,193
 Ameriben - Member,08:00,6,7,7,85.71%,24,0.00%,113.09%,72,3.14%,6
 Ameriben - Member,08:30,8,14,14,100.00%,2,0.00%,179.26%,932,33.07%,14
 Ameriben - Member,09:00,10,20,20,90.00%,11,0.00%,202.22%,828,78.59%,18
@@ -74,10 +94,14 @@ Ameriben - Member,10:30,18,15,15,93.33%,9,0.00%,84.70%,939,77.61%,14
 Ameriben - Member,11:00,19,28,24,53.57%,62,3.57%,150.86%,870,74.54%,15
 Ameriben - Member,11:30,21,28,30,85.71%,36,3.57%,134.29%,1243,83.64%,24
 Ameriben - Member,12:00,18,24,23,54.17%,57,4.17%,130.93%,1196,84.00%,13
-Ameriben - Member,12:30,20,15,14,78.57%,27,6.67%,73.71%,1557,87.03%,11
+Ameriben - Member,12:30,20,15,14,73.33%,27,6.67%,73.71%,1557,87.03%,11
 Ameriben - Member,13:00,14,18,15,38.89%,91,0.00%,129.59%,1187,88.90%,7
-Ameriben - Member,13:30,16,23,24,30.43%,200,4.35%,147.72%,846,87.94%,7
-Caremore Provider (CPCS) Grand Total,,237,277,277,85.92%,27,0.00%,116.88%,408,56.88%,238
+Ameriben - Member,13:30,16,23,24,30.43%,200,4.35%,147.72%,970,89.31%,7
+Ameriben - Member,14:00,18,17,18,52.94%,75,0.00%,93.05%,1527,91.70%,9
+Ameriben - Member,14:30,15,17,14,70.59%,31,0.00%,112.43%,1202,67.74%,12
+Ameriben - Member,15:00,16,18,20,50.00%,122,5.56%,110.84%,1610,91.22%,9
+Ameriben - Member,15:30,18,14,14,57.14%,67,0.00%,78.56%,1808,88.98%,8
+Caremore Provider (CPCS) Grand Total,,387,419,419,90.69%,18,0.00%,108.27%,405,62.09%,380
 Caremore Provider (CPCS),8:00,2,3,3,100.00%,1,0.00%,150.00%,201,7.14%,3
 Caremore Provider (CPCS),8:30,8,1,1,100.00%,1,0.00%,12.50%,876,100.00%,1
 Caremore Provider (CPCS),9:00,7,9,9,100.00%,1,0.00%,128.57%,305,42.87%,9
@@ -88,6 +112,10 @@ Caremore Provider (CPCS),11:00,23,34,34,100.00%,1,0.00%,147.83%,358,51.24%,34
 Caremore Provider (CPCS),11:30,16,31,31,100.00%,1,0.00%,193.75%,350,48.47%,31
 Caremore Provider (CPCS),12:00,37,33,33,100.00%,1,0.00%,89.19%,520,68.17%,33
 Caremore Provider (CPCS),12:30,32,48,48,72.92%,51,0.00%,150.00%,471,83.24%,35
-Caremore Provider (CPCS),13:00,30,44,44,40.91%,107,0.00%,146.67%,387,90.13%,18
-Caremore Provider (CPCS),13:30,28,23,23,100.00%,1,0.00%,82.14%,364,50.50%,23
-,,,,,,,,,,,
+Caremore Provider (CPCS),13:00,30,45,45,42.22%,104,0.00%,150.00%,384,90.26%,19
+Caremore Provider (CPCS),13:30,28,32,32,100.00%,1,0.00%,114.29%,423,59.72%,32
+Caremore Provider (CPCS),14:00,34,41,41,100.00%,1,0.00%,120.59%,336,56.70%,41
+Caremore Provider (CPCS),14:30,29,40,40,100.00%,1,0.00%,137.93%,376,69.00%,40
+Caremore Provider (CPCS),15:00,44,23,23,100.00%,1,0.00%,52.27%,310,100.00%,23
+Caremore Provider (CPCS),15:30,43,28,28,100.00%,1,0.00%,65.12%,547,100.00%,28
+Caremore Provider (CPCS),,387,419,419,90.69%,18,0.00%,108.27%,405,62.09%,380
